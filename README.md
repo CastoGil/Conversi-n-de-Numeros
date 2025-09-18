@@ -1,7 +1,6 @@
-# 🐍 Programación 1 — Trabajo Integrador en Python  
+# 🐍 — Trabajo Integrador de Matematicas y Programacion en Python  
 
-**Cátedra:** Programación 1 — TUP (UTN)  
-**Unidad:** Listas y estructuras de control.  
+**Cátedra:** Matematicas — TUP (UTN)   
 
 ---
 
